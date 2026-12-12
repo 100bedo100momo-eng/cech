@@ -1,0 +1,1 @@
+{"expo":{"name":"سينما تشيك","slug":"cinecheck","scheme":"cinecheck","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"dark","splash":{"backgroundColor":"#090b12"},"assetBundlePatterns":["**/*"],"plugins":["expo-router"],"experiments":{"typedRoutes":true},"android":{"package":"com.cinecheck.app"},"ios":{"bundleIdentifier":"com.cinecheck.app"}}}
