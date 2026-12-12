@@ -1,0 +1,2 @@
+import {Watched} from '../store/useCineStore';
+export function badges(w:Watched[]){const movies=w.filter(x=>x.type==='movie').length;const days:Record<string,number>={};w.forEach(x=>{const day=x.watchedAt.slice(0,10);days[day]=(days[day]||0)+1});return [{id:'first',title:'أول مشاهدة',icon:'🎬',ok:w.length>=1},{id:'10',title:'10 أعمال',icon:'🍿',ok:w.length>=10},{id:'100',title:'100 فيلم',icon:'🏆',ok:movies>=100},{id:'marathon',title:'ماراثون سينمائي',icon:'🔥',ok:Object.values(days).some(x=>x>=5)},{id:'complete',title:'جامع السلاسل',icon:'✨',ok:false}]}

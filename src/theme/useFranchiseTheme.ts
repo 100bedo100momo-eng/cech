@@ -1,0 +1,1 @@
+export {useFranchiseTheme} from './ThemeProvider';
